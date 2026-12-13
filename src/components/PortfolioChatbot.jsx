@@ -22,7 +22,7 @@ import {
   sendChatMessage,
   GROQ_MODELS,
 } from '../services/groqService';
-import profilePhoto from '../assets/Modern Portfolio Portrait with Blue Geometric Accents.png';
+import profilePhoto from '../assets/portfolio-portrait.webp';
 
 const SUGGESTIONS = [
   "What is Irfan's tech stack?",

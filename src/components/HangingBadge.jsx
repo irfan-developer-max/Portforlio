@@ -1,5 +1,4 @@
 import { useRef, useEffect, useCallback } from 'react';
-import idBadgeImg from '../assets/Modern Blue Developer ID Badge.png';
 
 export default function HangingBadge({ className = '' }) {
   const containerRef = useRef(null);
@@ -218,8 +217,12 @@ export default function HangingBadge({ className = '' }) {
             }}
           />
           <img
-            src={idBadgeImg}
+            src="/hero-badge.webp"
             alt="Mohd Irfan - Full Stack Developer ID Badge"
+            width={700}
+            height={840}
+            fetchPriority="high"
+            decoding="sync"
             draggable={false}
             className="w-[280px] sm:w-[340px] md:w-[390px] lg:w-[425px] h-auto object-contain outline-none select-none filter-none drop-shadow-none relative z-[2]"
           />

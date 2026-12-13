@@ -95,6 +95,10 @@ export default function ProjectImageUploader({ project, onImageChange, className
           <img
             src={imageSrc}
             alt={project.alt || `${project.title} web application interface`}
+            width={1200}
+            height={580}
+            loading="lazy"
+            decoding="async"
             onError={() => setHasError(true)}
             className="h-full w-full object-cover transition-transform duration-700 group-hover/image:scale-105"
           />

@@ -1,8 +1,8 @@
 // IndexedDB and LocalStorage persistence for portfolio projects and uploaded images
-import ecommerceImage from '../assets/ecommerce.png';
-import erpImage from '../assets/ERP.png';
-import kidzofiImage from '../assets/kidzofi.png';
-import staffingImage from '../assets/Staffing.png';
+import ecommerceImage from '../assets/ecommerce.webp';
+import erpImage from '../assets/ERP.webp';
+import kidzofiImage from '../assets/kidzofi.webp';
+import staffingImage from '../assets/Staffing.webp';
 
 const DB_NAME = 'PortfolioImageDB';
 const DB_VERSION = 1;
